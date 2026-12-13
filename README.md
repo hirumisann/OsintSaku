@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+\<div align="center">
 
 \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=550&lines=OsintSaku;Desktop+%26+Android;OSINT+Toolkit](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=34\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=OsintSaku;Desktop+%26+Android;OSINT+Toolkit)" alt="OsintSaku" />
 
