@@ -7,7 +7,6 @@
 <br /><br />
 
 <a href="https://github.com/HirumiSann/OsintSaku/stargazers"><img src="https://img.shields.io/github/stars/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=38BDF8&logo=github&logoColor=white" alt="Stars" /></a>
-<a href="https://github.com/HirumiSann/OsintSaku/releases/latest"><img src="https://img.shields.io/github/v/release/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=22D3EE&logo=github&logoColor=white" alt="Release" /></a>
 <a href="https://github.com/HirumiSann/OsintSaku/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=38BDF8" alt="License" /></a>
 <a href="https://github.com/HirumiSann/OsintSaku/graphs/contributors"><img src="https://img.shields.io/github/contributors/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=0EA5E9" alt="Contributors" /></a>
 <a href="https://github.com/HirumiSann/OsintSaku/commits"><img src="https://img.shields.io/github/last-commit/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=0284C7" alt="Last Commit" /></a>
