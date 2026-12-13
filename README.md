@@ -115,7 +115,7 @@ Tersedia dalam dua versi:
 <td>Informasi profil dan tag nomor.</td>
 </tr>
 <tr>
-<td align="center"><img src="https://cdn.simpleicons.org/microsoftexcel/38BDF8" height="24" alt="Batch CSV" /></td>
+<td align="center"><img src="https://cdn-icons-png.magnific.com/256/17876/17876856.png" height="24" alt="Batch CSV" /></td>
 <td><b>Batch CSV</b></td>
 <td>Import dan export data CSV.</td>
 </tr>
