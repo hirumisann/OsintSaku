@@ -158,7 +158,7 @@ Tersedia dalam dua versi:
 
 <table>
 <tr>
-<th><img src="https://cdn.simpleicons.org/windows/0078D6" height="28" alt="Windows" /><br />Desktop</th>
+<th><img src="https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png" height="28" alt="Windows" /><br />Desktop</th>
 <th><img src="https://cdn.simpleicons.org/android/3DDC84" height="28" alt="Android" /><br />Android</th>
 </tr>
 <tr>
