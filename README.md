@@ -1,334 +1,455 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# 🔍 OsintSaku
+\<a href="[https://github.com/HirumiSann/OsintSaku](https://github.com/HirumiSann/OsintSaku)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=OsintSaku;Desktop+%26+Android+Toolkit;Open+Source+OSINT+Project](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=32\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=OsintSaku;Desktop+%26+Android+Toolkit;Open+Source+OSINT+Project)" alt="OsintSaku Animation" />
+\</a>
 
-### Android OSINT & Phone Intelligence Toolkit
+### 🔍 OsintSaku
 
-**Aplikasi Android untuk riset informasi nomor telepon dan pemeriksaan akun media sosial melalui satu antarmuka yang praktis.**
+**OSINT & Phone Intelligence Toolkit**
 
-<p>
-  <img src="https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Design-Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
-</p>
+Aplikasi untuk riset OSINT, pemeriksaan informasi nomor telepon, dan pengelolaan informasi dalam satu ekosistem Desktop dan Android.
 
-<p>
-  <a href="https://github.com/HirumiSann/OsintSaku/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK-LATEST%20RELEASE-00C853?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/HirumiSann/OsintSaku/releases">
-    <img src="https://img.shields.io/badge/ALL%20RELEASES-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Desktop-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Desktop-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge\&logo=jetpackcompose\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/License-See%20LICENSE-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/License-See%20LICENSE-blue?style=for-the-badge\&logo=github)"/>
+\</p>
+
+\<p>
+&#x20; \<a href="[https://github.com/HirumiSann/OsintSaku](https://github.com/HirumiSann/OsintSaku)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20SOURCE%20CODE-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20SOURCE%20CODE-GitHub-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/HirumiSann/OsintSaku/releases/latest](https://github.com/HirumiSann/OsintSaku/releases/latest)">
+&#x20;   \<img src="[https://img.shields.io/badge/DOWNLOAD%20ANDROID-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/DOWNLOAD%20ANDROID-APK-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 **Developed by [Muhammad Hilmy](https://github.com/HirumiSann)**
 
 [GitHub](https://github.com/HirumiSann) • [Instagram](https://instagram.com/hirumidev)
 
-</div>
+\</div>
 
 ---
 
-## 📌 About OsintSaku
+## 📌 About The Project
 
-**OsintSaku** merupakan aplikasi Android berbasis **Kotlin dan Jetpack Compose** yang dirancang untuk membantu proses riset OSINT (Open Source Intelligence), khususnya terkait nomor telepon dan informasi akun media sosial.
+**OsintSaku** adalah proyek perangkat lunak OSINT yang menyediakan dua versi aplikasi, yaitu Desktop dan Android.
 
-Aplikasi ini mengintegrasikan beberapa modul pemeriksaan dalam satu aplikasi, termasuk pencarian profil dan tag GetContact, pemeriksaan akun Facebook dan Instagram, pemrosesan data CSV, serta pengelolaan riwayat pencarian.
+Dikembangkan untuk menghadirkan pengalaman riset informasi yang praktis melalui antarmuka yang mudah digunakan, pengelolaan data, dan integrasi berbagai modul pemeriksaan.
 
-Dengan pendekatan penyimpanan lokal, aplikasi dirancang agar data riwayat dan preferensi pengguna dapat dikelola langsung melalui perangkat Android.
+### 💻 Available Platforms
 
-### ✨ Highlights
+\<table>
+\<tr>
+\<td width="50%" align="center">
 
-- Native Android application.
-- Modern Jetpack Compose interface.
-- Multiple scanning modes.
-- Batch CSV processing.
-- Local database with Room SQLite.
-- Dark Mode and Light Mode.
-- Adaptive layout for phones and tablets.
+### 🖥️ Desktop Version
+
+\<img src="[https://img.shields.io/badge/Python-Desktop-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Desktop-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+
+Aplikasi desktop berbasis Python yang dijalankan melalui Windows Terminal atau Command Prompt.
+
+**Main File:** `osintsaku.py`
+
+\<a href="#-desktop-version">Desktop Guide →\</a>
+
+\</td>
+\<td width="50%" align="center">
+
+### 📱 Android Version
+
+\<img src="[https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/>
+
+Aplikasi Android dengan antarmuka native modern menggunakan Kotlin dan Jetpack Compose.
+
+**Package:** APK
+
+\<a href="#-android-version">Android Guide →\</a>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📥 Download & Installation
+## 📥 Download OsintSaku
 
-<div align="center">
+\<div align="center">
 
-### Get the Latest Version
+### Choose Your Platform
 
-**OsintSaku for Android**
+\<table>
+\<tr>
+\<td align="center" width="50%">
 
-<a href="https://github.com/HirumiSann/OsintSaku/releases/latest">
-  <img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-</a>
+\<img src="[https://img.shields.io/badge/WINDOWS-DESKTOP-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/WINDOWS-DESKTOP-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)"/>
+
+### Desktop Edition
+
+**Python Application**
+
+Jalankan langsung melalui Python di komputer Windows.
+
+\<a href="[https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip](https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip)">
+&#x20; \<img src="[https://img.shields.io/badge/DOWNLOAD%20SOURCE%20CODE-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/DOWNLOAD%20SOURCE%20CODE-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+\</td>
+\<td align="center" width="50%">
+
+\<img src="[https://img.shields.io/badge/ANDROID-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/ANDROID-APK-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/>
+
+### Android Edition
+
+**Native Android Application**
+
+Unduh APK versi terbaru dan instal di smartphone Android.
+
+\<a href="[https://github.com/HirumiSann/OsintSaku/releases/latest](https://github.com/HirumiSann/OsintSaku/releases/latest)">
+&#x20; \<img src="[https://img.shields.io/badge/DOWNLOAD%20APK-00C853?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/DOWNLOAD%20APK-00C853?style=for-the-badge\&logo=android\&logoColor=white)"/>
+\</a>
+
+\</td>
+\</tr>
+\</table>
 
 [View All Releases](https://github.com/HirumiSann/OsintSaku/releases)
 
-</div>
-
-### Installation Steps
-
-1. Buka halaman [GitHub Releases](https://github.com/HirumiSann/OsintSaku/releases/latest).
-2. Pilih versi terbaru OsintSaku.
-3. Unduh file APK yang tersedia pada bagian Assets.
-4. Buka file APK melalui perangkat Android.
-5. Ikuti petunjuk instalasi Android.
-
-**Minimum Requirements**
-
-| Component | Requirement |
-|---|---|
-| Operating System | Android 7.0+ |
-| Minimum SDK | API 24 |
-| Target SDK | API 36 |
-| Architecture | Sesuai ABI APK yang dirilis |
-| Internet | Diperlukan untuk fitur online |
+\</div>
 
 ---
 
-## ✨ Main Features
+## ✨ Features & Capabilities
 
-| Feature | Description |
-|---|---|
-| 🔎 Multi Scan Mode | Mode Lengkap, Profil GTC, Tag GTC, dan Medsos IG/FB. |
-| 📘 Facebook Checker | Pemeriksaan informasi akun yang tersedia melalui alur pemulihan akun. |
-| 📸 Instagram Checker | Pemeriksaan informasi akun melalui mekanisme yang didukung layanan. |
-| 🏷️ GetContact Profile | Menampilkan informasi profil dan tag yang tersedia. |
-| 📊 Batch CSV | Impor daftar nomor dan ekspor hasil pemeriksaan ke CSV. |
-| 🔐 Account Management | Pengelolaan kredensial akun yang diperlukan oleh integrasi terkait. |
-| 🛡️ Verification | Antarmuka untuk menangani proses verifikasi layanan. |
-| 🗂️ Scan History | Menyimpan dan mengelola riwayat pemeriksaan secara lokal. |
-| 📄 Raw JSON Viewer | Melihat respons data dalam format JSON. |
-| 🎨 Adaptive UI | Dark Mode, Light Mode, dan System Theme. |
+| Feature                     | Description                                                         |
+| --------------------------- | ------------------------------------------------------------------- |
+| 🔎 Multi Scan Mode          | Berbagai mode pemeriksaan informasi nomor telepon.                  |
+| 📘 Facebook Checker         | Pemeriksaan informasi akun yang tersedia melalui integrasi terkait. |
+| 📸 Instagram Checker        | Pemeriksaan informasi akun Instagram melalui integrasi terkait.     |
+| 🏷️ GetContact Information  | Menampilkan informasi profil dan tag yang tersedia.                 |
+| 📊 Batch CSV                | Pengelolaan daftar data menggunakan format CSV.                     |
+| 🔐 Account Management       | Pengelolaan akun dan kredensial integrasi.                          |
+| 🛡️ Verification Management | Pengelolaan proses verifikasi layanan.                              |
+| 🗂️ Scan History            | Pengelolaan riwayat pemeriksaan.                                    |
+| 📄 Raw JSON Viewer          | Menampilkan respons data dalam format JSON.                         |
+| 🎨 Modern Interface         | Tampilan yang dirancang agar mudah digunakan.                       |
 
----
+### Desktop & Android
 
-## 📋 Scan Information
-
-Hasil pemeriksaan disajikan dalam beberapa kategori agar lebih mudah dibaca.
-
-### Phone Information
-- Nomor telepon.
-- Format internasional.
-- Format E.164.
-- Kode negara dan region.
-- Waktu pemeriksaan.
-
-### GetContact Information
-- Nama profil yang tersedia.
-- Jumlah tag.
-- Daftar tag.
-- Frekuensi tag jika tersedia.
-
-### Facebook Information
-- Status pemeriksaan akun.
-- Informasi profil yang tersedia.
-- Akun terkait jika tersedia.
-- Informasi pemulihan yang ditampilkan secara tersensor.
-
-### Instagram Information
-- Status pemeriksaan akun.
-- Informasi nama akun jika tersedia.
-- Informasi pemulihan yang disediakan layanan.
-- Foto profil jika tersedia.
-
-*Hasil pemeriksaan bergantung pada ketersediaan informasi, respons layanan pihak ketiga, dan pembatasan akses yang berlaku. Tidak semua informasi selalu tersedia.*
+Kedua platform memiliki implementasi dan lingkungan teknologi berbeda. Ketersediaan fitur dapat berbeda sesuai versi aplikasi.
 
 ---
 
-## 🚀 How to Use
+# 🖥️ Desktop Version
 
-### 1. Social Media Scan
+## Requirements
 
-1. Buka tab **Cari**.
-2. Masukkan nomor telepon dengan format yang benar.
-3. Pilih mode **Medsos IG/FB**.
-4. Tekan tombol **Pindai Nomor**.
-5. Tunggu hingga proses pemeriksaan selesai.
-6. Periksa hasil yang tersedia.
+Sebelum menjalankan OsintSaku Desktop, pastikan komputer sudah memiliki:
 
-### 2. GetContact Scan
+- Windows 10 atau Windows 11.
+- Python yang terinstal.
+- Git (opsional, untuk clone repository).
+- Koneksi internet untuk fitur yang memerlukannya.
 
-1. Buka tab **Akun**.
-2. Tambahkan akun yang diperlukan menggunakan mekanisme autentikasi resmi.
-3. Kembali ke tab **Cari**.
-4. Pilih mode Profil GTC atau Tag GTC.
-5. Masukkan nomor yang ingin diperiksa dengan izin yang sesuai.
-6. Tekan **Pindai Nomor**.
+### 1. Install Python
 
-### 3. Batch CSV
+Unduh Python melalui situs resmi:
 
-1. Buka tab **Cari**.
-2. Pilih menu **Batch CSV**.
-3. Pilih mode pemeriksaan.
-4. Impor file CSV.
-5. Jalankan pemrosesan sesuai batas penggunaan layanan.
-6. Ekspor hasil dalam format CSV.
+[https://www.python.org/downloads/](https://www.python.org/downloads/)
 
----
+Saat instalasi, aktifkan opsi:
 
-## ⚙️ System Architecture
+`Add Python to PATH`
 
-OsintSaku menggunakan pendekatan arsitektur **MVVM (Model-View-ViewModel)** dengan pemisahan tanggung jawab antara antarmuka, pengelolaan data, dan komunikasi jaringan.
+Periksa instalasi melalui CMD atau PowerShell:
 
-```text
-                 USER INPUT
-                     |
-                     v
-              PHONE PARSER
-              libphonenumber
-                     |
-                     v
-              VIEW MODEL
-            Kotlin Coroutines
-                     |
-                     v
-             OSINT REPOSITORY
-                     |
-          +----------+----------+
-          |          |          |
-          v          v          v
-       GTC API   FACEBOOK   INSTAGRAM
-          |          |          |
-          +----------+----------+
-                     |
-                     v
-               DATA MAPPING
-                     |
-              +------+------+
-              |             |
-              v             v
-          ROOM DB       COMPOSE UI
-              |             |
-              v             v
-          HISTORY       SCAN RESULT
+```powershell
+python --version
 ```
 
-### Technical Overview
+Jika perintah tersebut tidak dikenali, coba:
 
-**1. Phone Processing**
+```powershell
+py --version
+```
 
-Menggunakan Google libphonenumber untuk validasi, normalisasi, dan pemformatan nomor telepon.
+### 2. Download OsintSaku Desktop
 
-**2. Networking**
+**Cara pertama — Download ZIP**
 
-Menggunakan OkHttp dan WebView untuk komunikasi jaringan dan pemrosesan halaman yang diperlukan oleh integrasi.
+1. Buka repository OsintSaku.
+2. Klik tombol hijau **Code**.
+3. Pilih **Download ZIP**.
+4. Ekstrak file ZIP.
+5. Buka folder hasil ekstraksi.
 
-**3. Data Management**
+**Cara kedua — Git Clone**
 
-Room SQLite digunakan untuk penyimpanan riwayat lokal, sedangkan DataStore digunakan untuk preferensi aplikasi.
+Buka PowerShell atau CMD:
 
-**4. Background Processing**
+```powershell
+git clone https://github.com/HirumiSann/OsintSaku.git
+```
 
-Kotlin Coroutines dan Flow digunakan untuk mengelola proses asinkron serta pembaruan data.
+Masuk ke folder project:
 
-**5. User Interface**
+```powershell
+cd OsintSaku
+```
 
-Jetpack Compose dan Material Design 3 digunakan untuk membangun antarmuka yang responsif dan konsisten.
+### 3. Kenali Struktur Project
+
+Berdasarkan struktur repository:
+
+```text
+OsintSaku/
+│
+├── phonsint/
+│   └── ...
+│
+├── osintsaku.py
+├── LICENSE
+└── README.md
+```
+
+Keterangan:
+
+| File / Folder  | Fungsi                              |
+| -------------- | ----------------------------------- |
+| `osintsaku.py` | File utama aplikasi Desktop.        |
+| `phonsint/`    | Folder komponen atau modul project. |
+| `README.md`    | Dokumentasi aplikasi.               |
+| `LICENSE`      | Informasi lisensi project.          |
+
+### 4. Jalankan OsintSaku
+
+Buka terminal di dalam folder utama project.
+
+Jalankan perintah:
+
+```powershell
+python osintsaku.py
+```
+
+Jika menggunakan Python Launcher Windows:
+
+```powershell
+py osintsaku.py
+```
+
+Jika aplikasi berhasil dijalankan, ikuti tampilan dan petunjuk yang muncul pada aplikasi.
+
+### 5. Mengatasi ModuleNotFoundError
+
+Jika muncul pesan:
+
+```text
+ModuleNotFoundError: No module named 'nama_module'
+```
+
+Artinya terdapat modul Python yang belum tersedia pada environment.
+
+Jika repository menyediakan `requirements.txt`, instal dependensinya menggunakan:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Kemudian jalankan kembali:
+
+```powershell
+python osintsaku.py
+```
+
+**Catatan:** Repository yang terlihat saat ini belum menampilkan `requirements.txt`. Daftar dependensi harus disesuaikan dengan import dan konfigurasi aktual project, bukan dipasang secara sembarangan.
 
 ---
 
-## 🛠️ Tech Stack
+# 📱 Android Version
 
-| Technology | Purpose |
-|---|---|
-| Kotlin | Main Programming Language |
-| Jetpack Compose | UI Framework |
-| Material Design 3 | UI Design System |
-| Android SDK | Android Development |
-| OkHttp 4 | HTTP Networking |
-| WebView | Web Content Processing |
-| Moshi | JSON Serialization |
-| Room SQLite | Local Database |
-| Jetpack DataStore | Preferences Storage |
-| Kotlin Coroutines | Asynchronous Processing |
-| Kotlin Flow | Reactive Data Stream |
-| KSP | Kotlin Symbol Processing |
-| Coil | Image Loading |
-| libphonenumber | Phone Number Validation |
+## Installation Guide
+
+### 1. Download APK
+
+Buka halaman berikut:
+
+[https://github.com/HirumiSann/OsintSaku/releases/latest](https://github.com/HirumiSann/OsintSaku/releases/latest)
+
+### 2. Install Application
+
+1. Unduh file APK OsintSaku.
+2. Buka file yang sudah diunduh.
+3. Ikuti konfirmasi instalasi Android.
+4. Setelah selesai, buka OsintSaku.
+
+### Android Requirements
+
+| Component   | Requirement        |
+| ----------- | ------------------ |
+| OS          | Android 7.0+       |
+| Minimum SDK | API 24             |
+| Target SDK  | API 36             |
+| Internet    | Untuk fitur online |
+
+---
+
+## 📋 Application Information
+
+### Phone Information
+
+- Informasi nomor telepon.
+- Format internasional.
+- Normalisasi E.164.
+- Informasi kode negara dan region.
+
+### GetContact Information
+
+- Informasi profil yang tersedia.
+- Jumlah tag.
+- Daftar tag.
+- Frekuensi kemunculan tag jika tersedia.
+
+### Social Media Information
+
+- Status pemeriksaan akun.
+- Informasi profil yang tersedia.
+- Informasi pemulihan yang tersensor jika disediakan layanan.
+- Foto profil jika tersedia.
+
+### Data Management
+
+- Riwayat pemeriksaan.
+- Pencarian data.
+- Filter riwayat.
+- Raw JSON Viewer.
+- Import dan export CSV.
+
+---
+
+## 🛠️ Technology Stack
+
+### Desktop
+
+| Technology     | Purpose                        |
+| -------------- | ------------------------------ |
+| Python         | Main Programming Language      |
+| Python Modules | Desktop Application Components |
+
+### Android
+
+| Technology        | Purpose                   |
+| ----------------- | ------------------------- |
+| Kotlin            | Main Programming Language |
+| Jetpack Compose   | UI Framework              |
+| Material Design 3 | Design System             |
+| Room SQLite       | Local Database            |
+| OkHttp            | Networking                |
+| WebView           | Web Content Processing    |
+| Moshi             | JSON Serialization        |
+| DataStore         | Preferences               |
+| Coroutines & Flow | Asynchronous Processing   |
+| Coil              | Image Loading             |
+| libphonenumber    | Phone Number Processing   |
 
 ---
 
 ## 🔒 Privacy & Security
 
-OsintSaku dirancang dengan pendekatan penyimpanan lokal untuk mengurangi ketergantungan pada backend milik pengembang.
+OsintSaku dikembangkan dengan memperhatikan pengelolaan data pengguna.
 
-### Local Data Storage
+- Riwayat Android disimpan menggunakan database lokal.
+- Preferensi aplikasi disimpan melalui DataStore.
+- Komunikasi fitur online tetap bergantung pada layanan eksternal.
+- Hindari membagikan kredensial dan informasi pribadi.
+- Gunakan aplikasi pada lingkungan dan perangkat yang tepercaya.
 
-- Riwayat pemeriksaan disimpan menggunakan Room SQLite.
-- Preferensi aplikasi dikelola melalui DataStore.
-- Data lokal dapat dikelola melalui perangkat pengguna.
-
-### Important Security Notes
-
-- Jangan membagikan kredensial akun kepada orang lain.
-- Hindari memasukkan data pribadi ke perangkat yang tidak tepercaya.
-- Gunakan koneksi internet yang aman.
-- Pastikan integrasi pihak ketiga digunakan sesuai ketentuan layanannya.
-
-**Privacy Notice:** Penyimpanan lokal tidak berarti seluruh komunikasi aplikasi bersifat offline. Fitur yang membutuhkan layanan eksternal tetap melakukan komunikasi jaringan dengan layanan terkait.
+**Important:** Penyimpanan lokal tidak berarti seluruh aktivitas aplikasi berlangsung secara offline.
 
 ---
 
-## ⚠️ Disclaimer
+## ⚠️ Responsible Use
 
-OsintSaku merupakan proyek perangkat lunak untuk pembelajaran, pengembangan Android, dan riset OSINT yang bertanggung jawab.
+OsintSaku dibuat untuk tujuan pembelajaran, pengembangan perangkat lunak, dan riset OSINT yang bertanggung jawab.
 
-- Gunakan aplikasi hanya untuk pemeriksaan informasi yang sah dan memiliki dasar izin yang sesuai.
-- Hormati privasi dan hak setiap individu.
-- Jangan menggunakan aplikasi untuk stalking, doxxing, penipuan, intimidasi, atau tindakan yang melanggar hukum.
-- OsintSaku bukan aplikasi resmi maupun produk yang berafiliasi dengan GetContact, Facebook, atau Instagram.
-- Ketersediaan fitur pihak ketiga dapat berubah sewaktu-waktu.
-- Pengembang tidak bertanggung jawab atas penyalahgunaan aplikasi oleh pengguna.
+Pengguna wajib:
+
+- Menghormati privasi individu.
+- Memastikan pemeriksaan dilakukan secara sah dan memiliki izin yang sesuai.
+- Tidak menggunakan aplikasi untuk stalking, doxxing, penipuan, atau intimidasi.
+- Mematuhi kebijakan dan ketentuan layanan pihak ketiga.
+
+OsintSaku bukan produk resmi maupun aplikasi yang berafiliasi dengan GetContact, Facebook, atau Instagram.
 
 ---
 
-## 📦 Releases & Changelog
+## 📦 Releases & Version History
 
-Seluruh versi aplikasi dapat ditemukan pada halaman GitHub Releases.
+Semua versi resmi aplikasi tersedia melalui halaman GitHub Releases.
 
-[![Latest Release](https://img.shields.io/github/v/release/HirumiSann/OsintSaku?style=for-the-badge&logo=github)](https://github.com/HirumiSann/OsintSaku/releases/latest)
+\<div align="center">
 
-[![Downloads](https://img.shields.io/github/downloads/HirumiSann/OsintSaku/total?style=for-the-badge&logo=android)](https://github.com/HirumiSann/OsintSaku/releases)
+\<a href="[https://github.com/HirumiSann/OsintSaku/releases](https://github.com/HirumiSann/OsintSaku/releases)">   \<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20RELEASES-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20ALL%20RELEASES-181717?style=for-the-badge\&logo=github)"/> \</a>
 
-### Version History
+\</div>
 
-| Version | Description |
-|---|---|
-| v1.0.0 | Initial Release |
+### Changelog
 
-*Riwayat versi akan diperbarui mengikuti setiap publikasi release.*
+| Version | Updates         |
+| ------- | --------------- |
+| v1.0.0  | Initial Release |
+
+*Informasi versi diperbarui mengikuti publikasi resmi.*
 
 ---
 
 ## 👨‍💻 Developer
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github.com/HirumiSann.png" width="120" style="border-radius:50%;" />
+\<a href="[https://github.com/HirumiSann](https://github.com/HirumiSann)">
+&#x20; \<img src="[https://github.com/HirumiSann.png](https://github.com/HirumiSann.png)" width="120" alt="Muhammad Hilmy"/>
+\</a>
 
 ### Muhammad Hilmy
 
-**Owner & Android Developer — OsintSaku**
+**Founder & Developer of OsintSaku**
 
-[![GitHub](https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge&logo=github)](https://github.com/HirumiSann)
+\<p>   \<a href="[https://github.com/HirumiSann](https://github.com/HirumiSann)">     \<img src="[https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://instagram.com/hirumidev](https://instagram.com/hirumidev)">     \<img src="[https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge\&logo=instagram)"/>   \</a> \</p>
 
-[![Instagram](https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hirumidev)
+*Turning ideas into useful digital experiences.*
 
-*Building useful digital experiences through code.*
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 🌟 Support The Project
+
+Jika OsintSaku bermanfaat, kamu dapat mendukung pengembangannya dengan:
+
+- Memberikan ⭐ Star pada repository.
+- Melaporkan bug melalui GitHub Issues.
+- Memberikan saran pengembangan.
+- Membagikan project kepada komunitas developer.
+
+\<a href="[https://github.com/HirumiSann/OsintSaku](https://github.com/HirumiSann/OsintSaku)">
+&#x20; \<img src="[https://img.shields.io/badge/⭐%20STAR%20THIS%20REPOSITORY-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/⭐%20STAR%20THIS%20REPOSITORY-GitHub-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+---
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Explore+Information.;Respect+Privacy.;Build+Responsibly](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=500\&lines=Explore+Information.;Respect+Privacy.;Build+Responsibly)." alt="Footer Animation"/>
 
 **OsintSaku**
 
-*Explore Information. Respect Privacy. Build Responsibly.*
+*One Project. Two Platforms. One Vision.*
 
-Made with Kotlin & Jetpack Compose.
+Made with passion by **Muhammad Hilmy**.
 
-© 2026 Muhammad Hilmy. All Rights Reserved.
+© 2026 OsintSaku. See LICENSE for terms of use.
 
-</div>
+\</div>
