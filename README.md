@@ -6,8 +6,6 @@
 <a href="https://github.com/HirumiSann/OsintSaku/graphs/contributors"><img src="https://img.shields.io/github/contributors/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=0EA5E9" alt="Contributors" /></a>
 <a href="https://github.com/HirumiSann/OsintSaku/commits"><img src="https://img.shields.io/github/last-commit/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=0284C7" alt="Last Commit" /></a>
 
-<br /><br />
-
 <!-- Open Source SVG Tech Stack -->
 <a href="https://python.org"><img src="https://cdn.simpleicons.org/python/3776AB" height="44" alt="Python" /></a>
 &nbsp;&nbsp;
@@ -17,17 +15,13 @@
 &nbsp;&nbsp;
 <a href="https://m3.material.io"><img src="https://cdn.simpleicons.org/materialdesign/6750A4" height="44" alt="Material Design 3" /></a>
 &nbsp;&nbsp;
-<a href="https://www.microsoft.com/windows"><img src="[https://cdn.simpleicons.org/windows/0078D6](https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png)" height="44" alt="Windows" /></a>
+<a href="https://www.microsoft.com/windows"><img src="https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png" height="44" alt="Windows" /></a>
 &nbsp;&nbsp;
 <a href="https://www.android.com"><img src="https://cdn.simpleicons.org/android/3DDC84" height="44" alt="Android" /></a>
-
-<br /><br />
 
 <a href="https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/DOWNLOAD_DESKTOP-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="38" alt="Download Desktop" /></a>
 &nbsp;
 <a href="https://github.com/HirumiSann/OsintSaku/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_ANDROID_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="38" alt="Download Android APK" /></a>
-
-<br /><br />
 
 <a href="#about"><img src="https://img.shields.io/badge/ABOUT-0B1220?style=for-the-badge&color=38BDF8" height="26" alt="About" /></a>
 &nbsp;
