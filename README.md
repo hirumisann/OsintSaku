@@ -1,10 +1,5 @@
 <div align="center">
-
-<br /><br />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=750&height=50&lines=OSINT+%26+Phone+Intelligence+Toolkit;One+Project.+Two+Platforms.;Explore.+Analyze.+Secure." alt="Typing Animation" />
-
-<br /><br />
 
 <a href="https://github.com/HirumiSann/OsintSaku/stargazers"><img src="https://img.shields.io/github/stars/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=38BDF8&logo=github&logoColor=white" alt="Stars" /></a>
 <a href="https://github.com/HirumiSann/OsintSaku/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HirumiSann/OsintSaku?style=for-the-badge&labelColor=0B1220&color=38BDF8" alt="License" /></a>
@@ -22,7 +17,7 @@
 &nbsp;&nbsp;
 <a href="https://m3.material.io"><img src="https://cdn.simpleicons.org/materialdesign/6750A4" height="44" alt="Material Design 3" /></a>
 &nbsp;&nbsp;
-<a href="https://www.microsoft.com/windows"><img src="https://cdn.simpleicons.org/windows/0078D6" height="44" alt="Windows" /></a>
+<a href="https://www.microsoft.com/windows"><img src="[https://cdn.simpleicons.org/windows/0078D6](https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png)" height="44" alt="Windows" /></a>
 &nbsp;&nbsp;
 <a href="https://www.android.com"><img src="https://cdn.simpleicons.org/android/3DDC84" height="44" alt="Android" /></a>
 
