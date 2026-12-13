@@ -328,7 +328,7 @@ Ganti `nama-modul` dengan nama dependensi yang disebutkan pada pesan error.
 
 <!-- ==================== RELEASES ==================== -->
 <h2>
-  <img src="https://cdn.simpleicons.org/tag/38BDF8" height="26" align="absmiddle" />
+  <img src="https://www.pngall.com/wp-content/uploads/16/Manga-Sweat-Drop-PNG-Photos.png" height="26" align="absmiddle" />
   &nbsp;Releases
 </h2>
 
@@ -379,7 +379,7 @@ Ganti `nama-modul` dengan nama dependensi yang disebutkan pada pesan error.
 
 <!-- ==================== SUPPORT ==================== -->
 <h2>
-  <img src="https://cdn.simpleicons.org/heart/38BDF8" height="26" align="absmiddle" />
+  <img src="https://www.pngall.com/wp-content/uploads/16/Manga-Sweat-Drop-PNG-Photos.png" height="26" align="absmiddle" />
   &nbsp;Support
 </h2>
 
