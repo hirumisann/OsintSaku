@@ -1,30 +1,30 @@
 <div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=550&lines=OsintSaku;Desktop+%26+Android;OSINT+Toolkit](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=34\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=OsintSaku;Desktop+%26+Android;OSINT+Toolkit)" alt="OsintSaku" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=550&lines=OsintSaku;Desktop+%26+Android;OSINT+Toolkit" alt="OsintSaku" />
 
 **OSINT & Phone Intelligence Toolkit**
 
 Riset informasi nomor telepon dalam satu aplikasi. Tersedia untuk Windows Desktop dan Android.
 
-\<p>
-\<img src="[https://img.shields.io/badge/Desktop-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Desktop-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/UI-Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white](https://img.shields.io/badge/UI-Material%203-6750A4?style=for-the-badge\&logo=materialdesign\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/OSINT-Toolkit-38BDF8?style=for-the-badge](https://img.shields.io/badge/OSINT-Toolkit-38BDF8?style=for-the-badge)"/>
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Desktop-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Desktop" />
+<img src="https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/UI-Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material 3" />
+<img src="https://img.shields.io/badge/OSINT-Toolkit-38BDF8?style=for-the-badge" alt="OSINT Toolkit" />
+</p>
 
-\<a href="[https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip](https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip)">
-\<img src="[https://img.shields.io/badge/DOWNLOAD-DESKTOP-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/DOWNLOAD-DESKTOP-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/HirumiSann/OsintSaku/releases/latest](https://github.com/HirumiSann/OsintSaku/releases/latest)">
-\<img src="[https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/HirumiSann/OsintSaku/archive/refs/heads/main.zip">
+  <img src="https://img.shields.io/badge/DOWNLOAD-DESKTOP-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Desktop" />
+</a>
+<a href="https://github.com/HirumiSann/OsintSaku/releases/latest">
+  <img src="https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+</a>
 
-\<a href="[https://github.com/HirumiSann/OsintSaku](https://github.com/HirumiSann/OsintSaku)">Repository\</a> • \<a href="[https://github.com/HirumiSann/OsintSaku/releases](https://github.com/HirumiSann/OsintSaku/releases)">Releases\</a> • \<a href="[https://github.com/HirumiSann](https://github.com/HirumiSann)">Developer\</a>
+<a href="https://github.com/HirumiSann/OsintSaku">Repository</a> • <a href="https://github.com/HirumiSann/OsintSaku/releases">Releases</a> • <a href="https://github.com/HirumiSann">Developer</a>
 
 **Developed by Muhammad Hilmy**
 
-\</div>
+</div>
 
 ---
 
@@ -54,16 +54,16 @@ Tersedia dalam dua versi:
 
 ## 💻 Available Platforms
 
-\<div align="center">
+<div align="center">
 
-|   🖥️ Desktop  |     📱 Android     |
-| :------------: | :----------------: |
-|     Python     |       Kotlin       |
-|     Windows    |    Android 7.0+    |
-| Terminal / CMD | Native Application |
-| `osintsaku.py` |         APK        |
+|    🖥️ Desktop    |     📱 Android     |
+| :--------------: | :----------------: |
+|      Python      |       Kotlin       |
+|     Windows      |    Android 7.0+    |
+| Terminal / CMD   | Native Application |
+| `osintsaku.py`   |        APK         |
 
-\</div>
+</div>
 
 ---
 
@@ -148,7 +148,9 @@ Ganti `nama-modul` dengan nama dependensi yang disebutkan pada pesan error.
 
 ### Download APK
 
-\<a href="[https://github.com/HirumiSann/OsintSaku/releases/latest](https://github.com/HirumiSann/OsintSaku/releases/latest)"> \<img src="[https://img.shields.io/badge/GET%20LATEST%20APK-DOWNLOAD-00C853?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/GET%20LATEST%20APK-DOWNLOAD-00C853?style=for-the-badge\&logo=android\&logoColor=white)"/> \</a>
+<a href="https://github.com/HirumiSann/OsintSaku/releases/latest">
+  <img src="https://img.shields.io/badge/GET%20LATEST%20APK-DOWNLOAD-00C853?style=for-the-badge&logo=android&logoColor=white" alt="Get Latest APK" />
+</a>
 
 1. Buka halaman Releases.
 2. Pilih versi terbaru.
@@ -192,9 +194,9 @@ OsintSaku merupakan proyek independen dan tidak berafiliasi secara resmi dengan 
 
 ## 📦 Releases
 
-\<a href="[https://github.com/HirumiSann/OsintSaku/releases](https://github.com/HirumiSann/OsintSaku/releases)">
-\<img src="[https://img.shields.io/badge/VIEW%20ALL%20RELEASES-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20ALL%20RELEASES-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<a href="https://github.com/HirumiSann/OsintSaku/releases">
+  <img src="https://img.shields.io/badge/VIEW%20ALL%20RELEASES-181717?style=for-the-badge&logo=github" alt="View All Releases" />
+</a>
 
 | Version | Description     |
 | ------- | --------------- |
@@ -204,17 +206,24 @@ OsintSaku merupakan proyek independen dan tidak berafiliasi secara resmi dengan 
 
 ## 👨‍💻 Developer
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/HirumiSann](https://github.com/HirumiSann)"> \<img src="[https://github.com/HirumiSann.png](https://github.com/HirumiSann.png)" width="110" alt="Developer"/> \</a>
+<a href="https://github.com/HirumiSann">
+  <img src="https://github.com/HirumiSann.png" width="110" alt="Developer" />
+</a>
 
 ### Muhammad Hilmy
 
 **Founder & Developer — OsintSaku**
 
-\<a href="[https://github.com/HirumiSann](https://github.com/HirumiSann)"> \<img src="[https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge\&logo=github)"/> \</a> \<a href="[https://instagram.com/hirumidev](https://instagram.com/hirumidev)"> \<img src="[https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge\&logo=instagram)"/> \</a>
+<a href="https://github.com/HirumiSann">
+  <img src="https://img.shields.io/badge/GitHub-HirumiSann-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+<a href="https://instagram.com/hirumidev">
+  <img src="https://img.shields.io/badge/Instagram-hirumidev-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -222,11 +231,13 @@ OsintSaku merupakan proyek independen dan tidak berafiliasi secara resmi dengan 
 
 Jika project ini bermanfaat, jangan lupa berikan ⭐ **Star** pada repository!
 
-\<a href="[https://github.com/HirumiSann/OsintSaku](https://github.com/HirumiSann/OsintSaku)"> \<img src="[https://img.shields.io/badge/STAR%20THIS%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/STAR%20THIS%20PROJECT-181717?style=for-the-badge\&logo=github)"/> \</a>
+<a href="https://github.com/HirumiSann/OsintSaku">
+  <img src="https://img.shields.io/badge/STAR%20THIS%20PROJECT-181717?style=for-the-badge&logo=github" alt="Star This Project" />
+</a>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Explore+Information.;Respect+Privacy.;Build+Responsibly](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&duration=2500\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=450\&lines=Explore+Information.;Respect+Privacy.;Build+Responsibly)." alt="Footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Explore+Information.;Respect+Privacy.;Build+Responsibly" alt="Footer" />
 
 **OsintSaku © 2026 — Muhammad Hilmy**
 
