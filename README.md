@@ -185,7 +185,7 @@ Tersedia dalam dua versi:
 
 <!-- ==================== DESKTOP INSTALLATION ==================== -->
 <h1 id="desktop-installation">
-  <img src="https://cdn.simpleicons.org/windows/38BDF8" height="30" align="absmiddle" />
+  <img src="https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png" height="30" align="absmiddle" />
   &nbsp;Desktop Installation
 </h1>
 
@@ -193,7 +193,7 @@ Tersedia dalam dua versi:
 
 | | Kebutuhan |
 | :-- | :-- |
-| <img src="https://cdn.simpleicons.org/windows/38BDF8" height="20" alt="Windows" /> | Windows 10 / 11 |
+| <img src="https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png" height="20" alt="Windows" /> | Windows 10 / 11 |
 | <img src="https://cdn.simpleicons.org/python/38BDF8" height="20" alt="Python" /> | Python 3 terinstal |
 | <img src="https://cdn.simpleicons.org/git/38BDF8" height="20" alt="Git" /> | Git (opsional) |
 | <img src="https://cdn.simpleicons.org/googlechrome/38BDF8" height="20" alt="Internet" /> | Koneksi internet |
